@@ -1,0 +1,8 @@
+domain,language,setting,seeds,macro_f1_pct,reported_plus_minus,table,page
+restaurant,de,S1,42,70.1,,4.1,32
+restaurant,vi,S1,42,72.8,,4.1,32
+restaurant,zh,S1,42,73.2,,4.1,32
+phone,de,S1,42,69.7,,4.3,34
+phone,vi,S1,42,69.2,,4.3,34
+phone,zh,S1,42,73.0,,4.3,34
+restaurant,zh,S2-200,42|123|456,74.1,1.7,4.1,32

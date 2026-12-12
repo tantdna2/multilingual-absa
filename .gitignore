@@ -1,0 +1,8 @@
+data/
+pretrained_models/
+outputs/
+.venv/
+__pycache__/
+*.pt
+*.safetensors
+.env
